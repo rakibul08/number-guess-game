@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game zone</title>
+   <!-- fav-icon   -->
+    <link rel="shortcut icon" href="asset/images (1).jfif" type="image/x-icon">
+<!--  css  -->
+  <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body> 
+    <!-- input a value diya button visible|button a click kore title hidden  -->
+     <!-- start -->
+  <div class="main-box">
+    <!-- card 1 -->
+    <div class=" main">
+        <h2 id="title">button visible and title delete</h2>
+        <input  type="text" placeholder="Enter your value  Delete" id="input">
+        <br>
+        <button disabled id="button">Delete</button>
+    </div>
+    <!-- card -2 -->
+     <div class=" main">
+        <h2 id="updatitle">Add a new name</h2>
+        <input  type="text" placeholder="Enter your name" id="updateinput">
+        <br>
+        <button  id="addbutton">Add</button>
+    </div>
+  </div>
+  <!-- end  -->
+
+
+  <!-- -Guessing-Game html start-->
+    <h3>welcome to the number Guessing Game</h3>
+<main class="main-game-box">
+    <!-- Game start part-->
+    
+ <div id="cardone" class=" main">
+        <h2 id="">Wanna Play game?</h2>
+        <input  type="text" placeholder="Enter your name" id="fristinput">
+        <br>
+        <button class="btn"  id="fristbutton">enter name</button>
+        <h3 hidden id="missingmsg">Name Is Missing</h3>
+    </div>
+     <!-- Game start part end-->
+
+     <!-- player-1-part -->
+ <div id="cardtwo" class=" main">
+        <h2 id="Playername"></h2>
+        <input  type="number" placeholder="Enter your number" id="fristnumber">
+        <br>
+        <button class="btn" id="Playbutton">Let’s Play</button>
+        <h3 hidden id="numbermsg">Please give a number</h3>
+    </div>
+      <!-- player-1-part -->
+       <!-- player2 name part--> 
+
+       <div id="cardthree" class=" main">
+        <h2 id="titlethree">Player - 2 Name?</h2>
+        <input  type="text" placeholder="Enter your name" id="thireeinput">
+        <br>
+        <button class="btn"  id="threebutton">enter name</button>
+        <h3 hidden id="threemissingmsg">Name Is Missing</h3>
+    </div>
+       <!-- player2 name part -->
+
+
+       <!-- player-2-number  -->
+        <div id="cardfour" class=" main">
+        <h2 id="fourPlayername"></h2>
+        <input  type="number" placeholder="Guess a number" id="guessnumber">
+        <br>
+        <button class="btn" id="guessbutton">Guess</button>
+        <h3 hidden id="gusessnumbermsg">Guess a number</h3>
+    </div>
+     <!-- player-2-number  -->
+
+     <!-- winer card  -->
+         <div id="cardfive" class=" main">
+        <h2 id="winnermsg"></h2>
+        
+    </div>
+</main>
+
+    <!-- connceted js  -->
+     <script src="js/script.js"></script>
+</body>
+</html>

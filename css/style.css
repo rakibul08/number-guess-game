@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    background:gray;
+}
+
+.main-box{
+    width: 1320px;
+     display: flex;
+     padding: 20px 0;
+     justify-content:space-between;
+     align-items: center;
+     margin: 0 auto;
+}
+.main{
+    width: 500px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px; 
+    text-align: center;
+}
+
+.main h2{
+    font-size: 40px;
+    color: black;
+    font-weight: bold;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+.main input{
+
+padding: 10px 50px ;
+border-radius:  2px;
+border: none;
+border: 1px solid black;
+}
+.main button{
+    padding: 10px 20px ;
+    margin: 20px 0;
+    font-size: 30px;
+}
+.main h3{
+    color: white;
+    background-color: red;
+    padding: 20px;
+}
+.main-game-box{
+  padding:  0  40%;
+     
+    
+}
+h3{
+     font-size: 40px;
+    color: white;
+    font-weight: bold;
+    margin: 20px 0;
+    text-transform: uppercase;
+    text-align: center;
+}
+.btn{
+   padding: 10px 20px ;
+    margin: 20px 0;
+    font-size: 30px;
+    color: white;
+    background-color: #7041D3; 
+    border: none;
+}
+
+#cardtwo,#cardfour,#cardthree,#cardfive{
+    display: none;
+}
+
+h2{
+    color: blue;
+}
