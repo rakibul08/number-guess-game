@@ -28,6 +28,10 @@ let updateinput=document.getElementById("updateinput")
 let  upadetebox=document.getElementById("upadetebox")
 addbutton.addEventListener('click',()=>{
    let updateinputvalue=updateinput.value;
+   if(updateinputvalue==""){
+    alert("add your name")
+    return
+   }
    let newitem=document.createElement('h2')
    newitem.style.backgroundColor='red'
    newitem.style.padding='5px'
