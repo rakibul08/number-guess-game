@@ -25,9 +25,19 @@ button.addEventListener('click',()=>{
 let updatitle=document.getElementById("updatitle")
 let addbutton=document.getElementById("addbutton")
 let updateinput=document.getElementById("updateinput")
-
+let  upadetebox=document.getElementById("upadetebox")
 addbutton.addEventListener('click',()=>{
-   updatitle.innerText=updateinput.value;
+   let updateinputvalue=updateinput.value;
+   let newitem=document.createElement('h2')
+   newitem.style.backgroundColor='red'
+   newitem.style.padding='5px'
+   newitem.style.color='green'
+   newitem.innerText=updateinputvalue;
+  
+upadetebox.appendChild(newitem)
+updateinput.value="";
+
+//    updatitle.innerText=updateinput.value;
 
 })
 // end 
